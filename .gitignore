@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Signing / certificates
+*.pfx
+
+# Local database/configuration
+*.mdf
+*.ldf
+
+# OS
+.DS_Store
+Thumbs.db
